@@ -91,4 +91,16 @@ PCPS College
 University of Bedfordshire
 
 ## Academic Project
-This project was developed as part of the academic requirements for the BSc (Hons) Software Engineering programme.
+Academic Project Details
+
+Project Title: Taxi Booking System
+
+Subject: MCCT
+
+Programme: BSc (Hons) Software Engineering
+
+College: PCPS College
+
+University: University of Bedfordshire
+
+Developed By: Khagendra Bahadur Rawal
